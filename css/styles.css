@@ -1,0 +1,71 @@
+.parent {
+  width: 930px;
+  margin: 50px auto;
+  padding: 10px;
+  background-color: #fff;
+  border: 2px solid #2e7d32;
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  grid-template-rows: 150px 100px 150px 70px 70px;
+  gap: 10px;
+}
+
+.child {
+  background-color: #659a9a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.child-1 {
+  grid-column: 1 / 3;
+  grid-row: 1 / 4;
+}
+
+.child-2 {
+  grid-column: 3 / 5;
+  grid-row: 1 / 2;
+}
+
+.child-3 {
+  grid-column: 3 / 4;
+  grid-row: 2 / 4;
+}
+
+.child-4 {
+  grid-column: 4 / 5;
+  grid-row: 2 / 3;
+}
+
+.child-5 {
+  grid-column: 4 / 5;
+  grid-row: 3 / 4;
+}
+
+.child-6 {
+  grid-column: 1 / 3;
+  grid-row: 4 / 5;
+}
+
+.child-7 {
+  grid-column: 3 / 5;
+  grid-row: 4 / 5;
+}
+
+.child-8 {
+  grid-column: 1 / 2;
+  grid-row: 5 / 6;
+}
+
+.child-9 {
+  grid-column: 2 / 4;
+  grid-row: 5 / 6;
+}
+
+.child-10 {
+  grid-column: 4 / 5;
+  grid-row: 5 / 6;
+}
